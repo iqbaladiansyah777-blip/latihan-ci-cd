@@ -22,7 +22,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Lint (Ruff)
-        run: ruff check
+        run: ruff check .
 
       - name: Format Check (Black)
         run: black --check .
